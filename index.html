@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0e" />
+    <meta name="description" content="王志谦的产品与运营作品集，展示 AI 产品、跨境电商、个人自媒体与校园实践。" />
+    <link rel="icon" href="/icon.svg" />
+    <title>王志谦 | 产品与运营作品集</title>
+    <style>
+      html { background: #090a0e; }
+      .boot-splash { display: none; }
+      .boot-home .boot-splash {
+        display: grid;
+        place-items: center;
+        position: fixed;
+        inset: 0;
+        background: linear-gradient(#0b0c11, #151524 50%, #0b0c11);
+      }
+      .boot-splash img { display: block; width: clamp(68px, 6.7vw, 110px); height: auto; }
+    </style>
+    <script>
+      (() => {
+        const base = '%BASE_URL%'
+        const home = location.pathname === base || location.pathname === base.replace(/\/$/, '')
+        if (!home || (location.hash && location.hash !== '#home')) return
+
+        const fullImage = base + 'assets/hero-sculpture.webp'
+        const preload = document.createElement('link')
+        preload.rel = 'preload'
+        preload.as = 'image'
+        preload.href = fullImage
+        preload.setAttribute('imagesrcset', base + 'assets/hero-sculpture-720.webp 720w, ' + fullImage + ' 1200w')
+        preload.setAttribute('imagesizes', '(max-width: 800px) max(116vw, 76vh), max(72vw, 116vh)')
+        preload.setAttribute('fetchpriority', 'high')
+        document.head.appendChild(preload)
+
+        if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+          document.documentElement.classList.add('boot-home')
+        }
+      })()
+    </script>
+  </head>
+  <body style="margin:0">
+    <div id="root"><div class="boot-splash" aria-hidden="true"><img src="%BASE_URL%icon.svg" alt="" width="96" height="62" /></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

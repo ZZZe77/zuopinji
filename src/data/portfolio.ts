@@ -3,7 +3,6 @@ export const profile = {
   availability: '可立即到岗 · 每周出勤 5 天 · 可实习 6 个月及以上',
   avatar: '/assets/avatar/zhiqian.webp',
   avatarSmall: '/assets/avatar/zhiqian-420.webp',
-  resume: '/assets/resume/wang-zhiqian.pdf',
   contacts: [
     { key: 'email', label: '邮箱', value: '17839616302@163.com', protocol: 'mailto:' },
     { key: 'phone', label: '电话', value: '17839616302', protocol: 'tel:' },
@@ -123,7 +122,7 @@ export const projects: readonly Project[] = [
     metrics: [],
     videoTitle: '专业实践视频',
     works: [
-      { type: 'video', title: '数据资产入表与财务流程讲解', src: '/assets/campus/videos/campus-film.mp4', preview: '/assets/campus/covers/campus-film.webp', thumbnail: '/assets/campus/covers/campus-film-400.webp', previewWidth: 960, aspectRatio: 960 / 544 },
+      { type: 'video', title: '数据资产入表与财务流程讲解', src: '/assets/campus/videos/campus-film-v2.mp4', preview: '/assets/campus/covers/campus-film-v2.webp', thumbnail: '/assets/campus/covers/campus-film-v2-400.webp', previewWidth: 960, aspectRatio: 1272 / 720 },
     ],
     sections: [],
   },

@@ -2,7 +2,6 @@ import { ArrowUp, Copy, Mail, Phone } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { profile } from '../data/portfolio'
 import MotionTitle from './MotionTitle'
-import ResumeButton from './ResumeButton'
 
 type Props = { onNotice: (message: string) => void }
 
@@ -30,7 +29,6 @@ export default function ContactCard({ onNotice }: Props) {
       <MotionTitle>期待与您<span className="text-accent">交流</span></MotionTitle>
       <p data-motion-copy>{profile.availability}</p>
       <Contacts onNotice={onNotice} />
-      <ResumeButton />
       <Link className="back" to="/#home" data-motion-copy>回到顶部 <ArrowUp size={16}/></Link>
     </section>
   )

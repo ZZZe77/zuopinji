@@ -2,7 +2,6 @@ import { ArrowDown, ArrowDownRight } from 'lucide-react'
 import { Link, useLocation } from 'react-router-dom'
 import { profile } from '../data/portfolio'
 import { assetUrl } from '../lib/assets'
-import ResumeButton from './ResumeButton'
 
 export default function Hero() {
   const { hash } = useLocation()
@@ -36,7 +35,6 @@ export default function Hero() {
           <p>{profile.availability}</p>
           <div className="actions">
             <Link to="/#projects" className="button primary">查看作品 <ArrowDownRight size={20}/></Link>
-            <ResumeButton />
           </div>
         </div>
       </div>
